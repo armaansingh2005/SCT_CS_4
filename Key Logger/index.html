@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keyboard Event Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>⌨️ Keyboard Event Visualizer</h1>
+
+    <div class="key-display" id="keyDisplay">
+        Press Any Key
+    </div>
+
+    <div class="info-grid">
+        <div class="card">
+            <h3>Key</h3>
+            <p id="key">-</p>
+        </div>
+
+        <div class="card">
+            <h3>Code</h3>
+            <p id="code">-</p>
+        </div>
+
+        <div class="card">
+            <h3>Event Type</h3>
+            <p id="eventType">-</p>
+        </div>
+
+        <div class="card">
+            <h3>Total Keys</h3>
+            <p id="count">0</p>
+        </div>
+    </div>
+
+    <div class="controls">
+        <button id="downloadBtn">Download Log</button>
+        <button id="clearBtn">Clear Log</button>
+    </div>
+
+    <div class="log-section">
+        <h2>Session Log</h2>
+        <div id="logContainer"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
